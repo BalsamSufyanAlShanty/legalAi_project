@@ -1,0 +1,165 @@
+/* ==== ألوان رئيسية ==== */
+:root {
+    --primary-dark: #1a2b48;
+    --gold: #c5a059;
+    --light-bg: #f8f9fa;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: var(--light-bg);
+    padding-top: 70px;
+}
+
+/* ألوان وأزرار */
+.bg-primary-dark { background-color: var(--primary-dark) !important; }
+.text-primary-dark { color: var(--primary-dark) !important; }
+.text-gold { color: var(--gold) !important; }
+
+.btn-gold {
+    background-color: var(--gold);
+    color: #fff;
+    border: none;
+    transition: 0.3s;
+}
+.btn-gold:hover { background-color: #b08d45; }
+
+.btn-primary-dark { background-color: var(--primary-dark); color: #fff; }
+.btn-primary-dark:hover { background-color: #132036; }
+
+/* Hero */
+.hero-section {
+    height: 80vh;
+    background: linear-gradient(rgba(26,43,72,0.85), rgba(26,43,72,0.85)), 
+                url('https://alzayatfirm.com/wp-content/uploads/2023/10/كيف-تصبح-مستشار-قانوني-ناجح-خلال-فترة-وجيزة-بالخطوات-؟.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* الخدمات */
+.service-card {
+    border: none;
+    transition: transform 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.service-card:hover { transform: translateY(-5px); }
+
+/* الشات بوت */
+.chat-toggler {
+    position: fixed;
+    bottom: 30px; right: 30px;
+    width: 60px; height: 60px;
+    background-color: var(--gold); color: white;
+    border: none; border-radius: 50%;
+    font-size: 24px; cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 1000; transition: 0.3s;
+}
+.chat-toggler:hover { transform: scale(1.1); }
+
+.chatbot-container {
+    position: fixed;
+    bottom: 100px; right: 30px;
+    width: 350px; height: 450px;
+    background: white; border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+    display: none; flex-direction: column;
+    overflow: hidden; z-index: 999;
+    border: 1px solid #eee;
+}
+.chatbot-container.open { display: flex !important; }
+
+.chatbot-header { background-color: var(--primary-dark); color: white; padding: 15px; font-weight: bold; }
+.chatbot-body { flex: 1; padding: 15px; overflow-y: auto; background-color: #fdfdfd; }
+.chatbot-footer { padding: 10px; border-top: 1px solid #eee; background: white; }
+
+.message {
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    max-width: 80%;
+    line-height: 1.5;
+}
+.bot-message { background-color: #e9ecef; color: #333; align-self: flex-start; border-bottom-right-radius: 0; }
+.user-message { background-color: var(--primary-dark); color: white; margin-right: auto; border-bottom-left-radius: 0; }
+
+/* واتساب */
+.whatsapp-btn {
+    position: fixed; bottom: 30px; left: 30px;
+    background-color: #25d366; color: white;
+    width: 60px; height: 60px; border-radius: 50%;
+    text-align: center; font-size: 35px; line-height: 60px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2); z-index: 1000;
+    transition: 0.3s;
+}
+.whatsapp-btn:hover { background-color: #128c7e; transform: scale(1.1); }
+
+/* آراء العملاء */
+.testimonial-card { border: 1px solid #eee; background-color: #fcfcfc; border-radius: 8px; }
+.border-gold { border-color: var(--gold) !important; }
+/* تنسيقات زر المستخدم */
+.navbar-nav .dropdown-toggle {
+    color: var(--gold) !important;
+}
+
+.navbar-nav .dropdown-menu {
+    background-color: var(--primary-dark);
+    border: 1px solid var(--gold);
+}
+
+.navbar-nav .dropdown-item {
+    color: white;
+}
+
+.navbar-nav .dropdown-item:hover {
+    background-color: var(--gold);
+    color: var(--primary-dark);
+}
+/* تنسيقات الـ scroll الناعم */
+html {
+    scroll-behavior: smooth;
+}
+
+/* تنسيقات الأقسام */
+section {
+    padding: 80px 0;
+}
+
+/* تنسيقات النافبار النشط */
+.navbar-nav .nav-link.active {
+    color: var(--gold) !important;
+    font-weight: bold;
+}
+section {
+    padding: 80px 0;
+    margin-bottom: 50px; /* مسافة إضافية بين الأقسام */
+}
+
+/* مسافة إضافية لبعض الأقسام */
+#services, #testimonials, #about, #contact {
+    margin-bottom: 80px;
+}
+
+#home {
+    margin-bottom: 0; /* الرئيسية بدون مسافة سفلية */
+}
+
+/* تأكد من أن كل قسم يبدأ بصفحة جديدة تقريباً */
+#services {
+    scroll-margin-top: 100px; /* تعويض النافبار الثابت */
+}
+
+#testimonials {
+    scroll-margin-top: 100px;
+}
+
+#about {
+    scroll-margin-top: 100px;
+}
+
+#contact {
+    scroll-margin-top: 100px;
+}
+
